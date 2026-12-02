@@ -9,6 +9,17 @@ def release(count=8, identifier=1, draft=False):
     return {'draft':draft,'tag_name':'v1','html_url':'https://github.com/lyzbcy/app/releases/tag/v1',
             'assets':[{'id':identifier,'name':'app.zip','download_count':count,'browser_download_url':'https://github.com/lyzbcy/app/releases/download/v1/app.zip'}]}
 class CollectorTests(unittest.TestCase):
+    def test_live_desk_counts_install_packages_across_releases(self):
+        import json
+        registry = json.loads((Path(__file__).resolve().parents[1] / 'products.json').read_text(encoding='utf-8'))
+        product = next(p for p in registry if p['id'] == 'laoyu-live-desk')
+        rows = [release(6, 1), release(1, 2)]
+        for index, item in enumerate(rows):
+            item['assets'][0]['name'] = product['assetName']
+            item['assets'].append({'name':'SHA256SUMS.txt','id':10+index,'download_count':2})
+        result = c.collect([product], getter=lambda path: rows if '?' in path else rows[0])
+        self.assertEqual(result['products'][0]['count'], 7)
+
     def test_brand_migration_counts_both_channels_once_and_uses_new_release(self):
         p={**P,'additionalStatsRepos':['lyzbcy/legacy','lyzbcy/legacy','lyzbcy/app']}
         calls=[]

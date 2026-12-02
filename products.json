@@ -118,5 +118,6 @@
     "assetPrefix": "laoyu-usage-sprite-",
     "assetSuffix": "-win32-x64.zip"
   },
-  {"id": "laoyu-video-quality", "releaseRepo": "lyzbcy/laoyu-video-quality-downloads", "assetPrefix": "LaoyuVideoQuality-", "assetSuffix": "-win-x64.exe"}
+  {"id": "laoyu-video-quality", "releaseRepo": "lyzbcy/laoyu-video-quality-downloads", "assetPrefix": "LaoyuVideoQuality-", "assetSuffix": "-win-x64.exe"},
+  {"id": "laoyu-live-desk", "releaseRepo": "lyzbcy/laoyu-live-desk", "assetName": "laoyu-live-desk-windows-x64.zip", "countAssetNames": ["laoyu-live-desk-windows-x64.zip"]}
 ]

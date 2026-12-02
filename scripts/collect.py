@@ -88,6 +88,8 @@ def collect(products, previous=None, getter=api, at=None):
                     cache[source] = release_list(source, getter)
                 for release in cache[source]:
                     for asset in release['assets']:
+                        if 'countAssetNames' in product and asset['name'] not in product['countAssetNames']:
+                            continue
                         key, count = (source, asset['id']), asset['download_count']
                         if key in seen or type(count) is not int or count < 0:
                             raise ValueError('Invalid or duplicate asset')
