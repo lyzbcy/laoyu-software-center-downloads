@@ -7145,63 +7145,63 @@
     "products": [
       {
         "id": "airpods-buddy",
-        "count": 1023,
+        "count": 1031,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "local-run-frontend",
         "count": 15,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "xuhuohua",
-        "count": 307,
+        "count": 309,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "sticker-maker",
         "count": 87,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "yijian-toudi",
         "count": 36,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "laoyu-tagger",
         "count": 3,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "miaomiao-tools",
-        "count": 224,
+        "count": 226,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "experiment-report",
         "count": 85,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "fanqie-publisher",
         "count": 29,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "douyin-comment",
         "count": 14,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "general-knowledge",
@@ -7237,55 +7237,61 @@
         "id": "laoyu-sync",
         "count": 220,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "laoyu-screen-switch",
         "count": 54,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "paid-to-watch",
         "count": 95,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "nettools",
         "count": 60,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "laoyu-disk-cleaner",
         "count": 18,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "handdrawn-kline",
         "count": 56,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "laoyu-whale-deployer",
         "count": 13,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "laoyu-usage-sprite",
         "count": 32,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       },
       {
         "id": "laoyu-video-quality",
         "count": 42,
         "status": "ok",
-        "updatedAt": "2026-12-01T18:05:00.923207+00:00"
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
+      },
+      {
+        "id": "laoyu-live-desk",
+        "count": 7,
+        "status": "ok",
+        "updatedAt": "2026-12-02T15:21:00.039129+00:00"
       }
     ]
   }
