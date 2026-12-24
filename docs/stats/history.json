@@ -10239,5 +10239,160 @@
         "updatedAt": "2026-12-23T07:50:12.559753+00:00"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "products": [
+      {
+        "id": "airpods-buddy",
+        "count": 1327,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "local-run-frontend",
+        "count": 25,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "xuhuohua",
+        "count": 387,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "sticker-maker",
+        "count": 90,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "yijian-toudi",
+        "count": 39,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "laoyu-tagger",
+        "count": 3,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "miaomiao-tools",
+        "count": 365,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "experiment-report",
+        "count": 125,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "fanqie-publisher",
+        "count": 29,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "douyin-comment",
+        "count": 14,
+        "status": "stale",
+        "updatedAt": "2026-12-04T02:32:03.787977+00:00"
+      },
+      {
+        "id": "general-knowledge",
+        "count": null,
+        "status": "untracked",
+        "updatedAt": null
+      },
+      {
+        "id": "computer-knowledge",
+        "count": null,
+        "status": "untracked",
+        "updatedAt": null
+      },
+      {
+        "id": "os-study",
+        "count": null,
+        "status": "untracked",
+        "updatedAt": null
+      },
+      {
+        "id": "gaokao-time-machine",
+        "count": null,
+        "status": "untracked",
+        "updatedAt": null
+      },
+      {
+        "id": "jiahao-test",
+        "count": null,
+        "status": "untracked",
+        "updatedAt": null
+      },
+      {
+        "id": "laoyu-sync",
+        "count": 261,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "laoyu-screen-switch",
+        "count": 60,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "paid-to-watch",
+        "count": 196,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "nettools",
+        "count": 64,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "laoyu-disk-cleaner",
+        "count": 18,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "handdrawn-kline",
+        "count": 58,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "laoyu-whale-deployer",
+        "count": 15,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "laoyu-usage-sprite",
+        "count": 39,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "laoyu-video-quality",
+        "count": 43,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      },
+      {
+        "id": "laoyu-live-desk",
+        "count": 8,
+        "status": "ok",
+        "updatedAt": "2026-12-24T07:51:49.680640+00:00"
+      }
+    ]
   }
 ]
