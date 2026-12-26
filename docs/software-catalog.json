@@ -91,19 +91,19 @@
     },
     {
       "id": "laoyu-whale-deployer",
-      "name": "大肥鲸宠物助手",
-      "summary": "会聊天、记偏好、学习技能的桌面 QQ 宠物，支持 Codex CLI/API；当前 QQ 组件限非商业使用。",
+      "name": "捞鱼",
+      "summary": "点一下毛绒桌宠，学一节免费编程课、攒代币捞伙伴。每套造型都能在毛绒和立绘间变身。",
       "category": "学习与趣味",
-      "stage": "正式版",
-      "icon": "chat",
+      "stage": "公开体验版",
+      "icon": "star",
       "kind": "desktop",
-      "siteUrl": "https://github.com/lyzbcy/laoyu-whale-downloads",
+      "siteUrl": "https://lyzbcy.top/#project/laoyu-whale-deployer",
       "releaseRepo": "lyzbcy/laoyu-whale-downloads",
       "releasePage": "https://github.com/lyzbcy/laoyu-whale-downloads/releases",
-      "assetPrefix": "LaoyuWhaleDeployer-",
-      "assetSuffix": "-win-x64.exe",
+      "assetPrefix": "laoyu-",
+      "assetSuffix": "-win-x64.zip",
       "includePrereleases": false,
-      "publishedVersion": "0.6.1",
+      "publishedVersion": "0.7.0",
       "videos": [],
       "iconImage": "assets/products/laoyu-whale-deployer.png",
       "supportedPlatforms": [
@@ -113,25 +113,25 @@
       "platformDownloads": {
         "darwin": {
           "arm64": {
-            "assetPrefix": "LaoyuWhaleDeployer-",
-            "assetSuffix": "-mac-arm64.dmg",
+            "assetPrefix": "laoyu-",
+            "assetSuffix": "-mac-arm64.zip",
             "includePrereleases": false,
             "fallbackRelease": {
-              "version": "0.6.1",
-              "name": "LaoyuWhaleDeployer-0.6.1-mac-arm64.dmg",
-              "url": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/download/v0.6.1/LaoyuWhaleDeployer-0.6.1-mac-arm64.dmg",
-              "sha256": "857e6f622e5958057618510db31aed34aab8090b5092681c5dd7b2a9eb86ec33",
-              "sizeBytes": 203455887
+              "version": "0.7.0",
+              "name": "laoyu-0.7.0-mac-arm64.zip",
+              "url": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/download/v0.7.0/laoyu-0.7.0-mac-arm64.zip",
+              "sha256": "345d545cef72394370e0624066f6023472a69f723c9edcde70e54184572178ea",
+              "sizeBytes": 8079749
             }
           }
         }
       },
       "fallbackRelease": {
-        "version": "0.6.1",
-        "name": "LaoyuWhaleDeployer-0.6.1-win-x64.exe",
-        "url": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/download/v0.6.1/LaoyuWhaleDeployer-0.6.1-win-x64.exe",
-        "sha256": "92be4ed36a9b223f04b614c4c1421b7ac4a0c6f1f45f6c9417827667f290227e",
-        "sizeBytes": 192402246
+        "version": "0.7.0",
+        "name": "laoyu-0.7.0-win-x64.zip",
+        "url": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/download/v0.7.0/laoyu-0.7.0-win-x64.zip",
+        "sha256": "a472e8db6ea52985dd524b340ac07bdae6836bf1efec7ac56e03cfea010731ce",
+        "sizeBytes": 7667193
       }
     },
     {

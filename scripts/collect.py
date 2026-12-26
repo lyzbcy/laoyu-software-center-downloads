@@ -97,7 +97,7 @@ def collect(products, previous=None, getter=api, at=None):
                         total += count
             latest = None
             try:
-                if product.get('releaseRepo'):
+                if product.get('releaseRepo') and product.get('includeReleaseMetadata', True):
                     latest = display_release(product, rows, getter, at)
             except Exception as error:
                 print(f'{identifier}: version display unavailable ({type(error).__name__})')
@@ -106,7 +106,10 @@ def collect(products, previous=None, getter=api, at=None):
         except Exception as error:
             before = old.get(identifier)
             if before and before.get('repository') == repo and isinstance(before.get('count'), int):
-                result.append({**before, 'status': 'stale'})
+                stale = {**before, 'status': 'stale'}
+                if not product.get('includeReleaseMetadata', True):
+                    stale['latestRelease'] = None
+                result.append(stale)
             else:
                 result.append({'id': identifier, 'repository': repo, 'count': None,
                                'status': 'unavailable', 'updatedAt': None, 'latestRelease': None})

@@ -312,16 +312,7 @@
       "count": 15,
       "status": "ok",
       "updatedAt": "2026-12-26T07:48:39.883669+00:00",
-      "latestRelease": {
-        "version": "0.6.3",
-        "name": "LaoyuWhaleDeployer-0.6.3-win-x64.exe",
-        "url": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/download/v0.6.3/LaoyuWhaleDeployer-0.6.3-win-x64.exe",
-        "sha256": "b941ce8644325bdb0da8d7718ce2fa654296509f1d2e0cc530cca65ad787eed8",
-        "page": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/tag/v0.6.3",
-        "notes": "大肥鲸宠物助手 0.6.3 · 两款免费形象与分层动画",
-        "prerelease": false,
-        "checkedAt": "2026-12-26T07:48:39.883669+00:00"
-      }
+      "latestRelease": null
     },
     {
       "id": "laoyu-usage-sprite",

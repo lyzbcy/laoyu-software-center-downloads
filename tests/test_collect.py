@@ -9,6 +9,26 @@ def release(count=8, identifier=1, draft=False):
     return {'draft':draft,'tag_name':'v1','html_url':'https://github.com/lyzbcy/app/releases/tag/v1',
             'assets':[{'id':identifier,'name':'app.zip','download_count':count,'browser_download_url':'https://github.com/lyzbcy/app/releases/download/v1/app.zip'}]}
 class CollectorTests(unittest.TestCase):
+    def test_portable_pet_keeps_counts_without_cross_version_installer_hints(self):
+        import json
+        registry = json.loads((Path(__file__).resolve().parents[1] / 'products.json').read_text(encoding='utf-8'))
+        product = next(p for p in registry if p['id'] == 'laoyu-whale-deployer')
+        calls = []
+        def get(path):
+            calls.append(path)
+            return [release(3, 1), release(5, 2)]
+        result = c.collect([product], getter=get, at='2026-12-26T18:55:00Z')
+        row = result['products'][0]
+        self.assertEqual((row['count'], row['repository'], row['latestRelease']), (8, product['releaseRepo'], None))
+        self.assertEqual(len(calls), 1)
+        self.assertFalse(result['additionalStats'])
+        row['latestRelease'] = {'name': 'old.exe'}
+        def fail(path):
+            raise OSError('offline')
+        stale = c.collect([product], result, getter=fail)['products'][0]
+        self.assertEqual((stale['count'], stale['updatedAt'], stale['status'], stale['latestRelease']),
+                         (8, row['updatedAt'], 'stale', None))
+
     def test_live_desk_counts_install_packages_across_releases(self):
         import json
         registry = json.loads((Path(__file__).resolve().parents[1] / 'products.json').read_text(encoding='utf-8'))
