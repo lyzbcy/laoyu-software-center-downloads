@@ -108,7 +108,7 @@
   },
   {
     "id": "laoyu-whale-deployer",
-    "releaseRepo": "lyzbcy/laoyu-whale-downloads",
+    "releaseRepo": "lyzbcy/laoyu-downloads",
     "assetPrefix": "laoyu-",
     "assetSuffix": "-win-x64.zip",
     "includeReleaseMetadata": false

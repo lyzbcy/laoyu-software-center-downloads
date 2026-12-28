@@ -92,14 +92,14 @@
     {
       "id": "laoyu-whale-deployer",
       "name": "捞鱼",
-      "summary": "点一下毛绒桌宠，学一节免费编程课、攒代币捞伙伴。每套造型都能在毛绒和立绘间变身。",
+      "summary": "给二次元爱好者和 AI 开发者的桌宠。用 Token 用量喂养伙伴，收集角色、换上整套造型，在毛绒玩偶和立绘间变身。",
       "category": "学习与趣味",
       "stage": "公开体验版",
       "icon": "star",
       "kind": "desktop",
-      "siteUrl": "https://lyzbcy.top/#project/laoyu-whale-deployer",
-      "releaseRepo": "lyzbcy/laoyu-whale-downloads",
-      "releasePage": "https://github.com/lyzbcy/laoyu-whale-downloads/releases",
+      "siteUrl": "https://lyzbcy.top/#project/laoyu",
+      "releaseRepo": "lyzbcy/laoyu-downloads",
+      "releasePage": "https://github.com/lyzbcy/laoyu-downloads/releases",
       "assetPrefix": "laoyu-",
       "assetSuffix": "-win-x64.zip",
       "includePrereleases": false,
@@ -119,7 +119,7 @@
             "fallbackRelease": {
               "version": "0.7.0",
               "name": "laoyu-0.7.0-mac-arm64.zip",
-              "url": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/download/v0.7.0/laoyu-0.7.0-mac-arm64.zip",
+              "url": "https://github.com/lyzbcy/laoyu-downloads/releases/download/v0.7.0/laoyu-0.7.0-mac-arm64.zip",
               "sha256": "345d545cef72394370e0624066f6023472a69f723c9edcde70e54184572178ea",
               "sizeBytes": 8079749
             }
@@ -129,7 +129,7 @@
       "fallbackRelease": {
         "version": "0.7.0",
         "name": "laoyu-0.7.0-win-x64.zip",
-        "url": "https://github.com/lyzbcy/laoyu-whale-downloads/releases/download/v0.7.0/laoyu-0.7.0-win-x64.zip",
+        "url": "https://github.com/lyzbcy/laoyu-downloads/releases/download/v0.7.0/laoyu-0.7.0-win-x64.zip",
         "sha256": "a472e8db6ea52985dd524b340ac07bdae6836bf1efec7ac56e03cfea010731ce",
         "sizeBytes": 7667193
       }

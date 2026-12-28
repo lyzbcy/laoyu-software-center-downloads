@@ -8,7 +8,7 @@ Windows x64 可用安装程序或 ZIP。Mac 按芯片选择 Apple Silicon 或 In
 
 在软件中心搜索「捞鱼」，找到毛绒桌宠，点下载。中心会按电脑选择版本、核对 SHA-256 并解压，之后就能从中心打开。桌宠 0.7.0 支持 Windows x64 和 Apple Silicon Mac，暂不支持 Intel Mac。轻量版与旧 QQ 助手分别保存资料，请保留原有知识库。
 
-只想要桌宠，可以[直接从官网下载](https://lyzbcy.top/#download/laoyu-whale-deployer)，也可以查看[桌宠的 GitHub 发行页](https://github.com/lyzbcy/laoyu-whale-downloads/releases/tag/v0.7.0)。课程和打捞免费，造型体验不扣款。
+只想要桌宠，可以[直接从官网下载](https://lyzbcy.top/#download/laoyu)，也可以查看[桌宠的 GitHub 发行页](https://github.com/lyzbcy/laoyu-downloads/releases/tag/v0.7.0)。课程和打捞免费，造型体验不扣款。
 
 ## 集中下载统计
 
